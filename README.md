@@ -1,4 +1,11 @@
 
+<img align="right" 
+     height="300" 
+     width="240" 
+     alt="demo" 
+     src="https://github.com/Hujim0/Hujim0/blob/d7482493fb85fac51266ba26874864ac2fca4199/output.gif?raw=true" />
+
+
 ### Proud 🦎🪽✨⬆️☁️
 
 
@@ -6,16 +13,6 @@
 [![HUJI ITMO](https://img.shields.io/badge/GitHub-HUJI_ITMO-181717?style=for-the-badge&logo=github)](https://github.com/huji-itmo)
 
 
-###
-
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Hujim0&locale=en&hide_title=false&layout=compact&card_width=200&langs_count=5&theme=dracula&hide_border=false&order=2" height="196" alt="languages graph"  />
-  <a href="https://git.io/streak-stats"><img src="https://github-readme-streak-stats-nine-orcin.vercel.app?user=Hujim0&theme=github-dark-dimmed" alt="GitHub Streak" /></a>
-</div> -->
-
-###
-
-<img src="https://github.com/Hujim0/Hujim0/blob/d7482493fb85fac51266ba26874864ac2fca4199/output.gif?raw=true" style="width: 100%; max-width: 600px; border: none; display: block;" alt="demo" />
 
 ###
 
