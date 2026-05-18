@@ -15,9 +15,7 @@
 
 ###
 
-<div align="center">
-  <img height="300" src="https://media1.tenor.com/m/79olVFRJwD0AAAAd/%D0%B2%D0%BE%D1%82-%D0%BA%D0%BE%D0%BC%D1%83-%D1%82%D0%BE.gif"  />
-</div>
+<img src="https://github.com/Hujim0/Hujim0/blob/d7482493fb85fac51266ba26874864ac2fca4199/output.gif?raw=true" style="width: 100%; max-width: 600px; border: none; display: block;" alt="demo" />
 
 ###
 
