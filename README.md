@@ -25,7 +25,7 @@
 ### Go
 | Repository | Description |
 |---|---|
-| **[yadro-impulse-2026-go](https://github.com/Hujim0/yadro-impulse-2026-go)** ⭐ | Dungeon challenge simulation with raylib GUI, concurrent event processing & state machine |
+| **[dungeon-challenge-go](https://github.com/Hujim0/dungeon-challenge-go)** ⭐ | Dungeon challenge simulation with raylib GUI, concurrent event processing & state machine |
 
 ### TypeScript / React / Next.js
 | Repository | Description |
