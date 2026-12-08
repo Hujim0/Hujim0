@@ -1,11 +1,4 @@
 
-<img align="right" 
-     height="300" 
-     width="240" 
-     alt="demo" 
-     src="./output.gif" />
-
-
 ### Proud 🦎🪽✨⬆️☁️
 
 
@@ -17,7 +10,10 @@
 | [Dungeon Challenge](https://github.com/Hujim0/dungeon-challenge-go) | Go event processor that tracks dungeon runs and produces player reports, with a CLI and a raylib desktop monitor. |
 
 ### 🏢 Check out my studying repos
-[![HUJI ITMO](https://img.shields.io/badge/GitHub-HUJI_ITMO-181717?style=for-the-badge&logo=github)](https://github.com/huji-itmo)
+<p>
+  <a href="https://github.com/huji-itmo"><img src="https://img.shields.io/badge/GitHub-HUJI_ITMO-181717?style=for-the-badge&logo=github" alt="HUJI ITMO" /></a>
+  <img src="./output.gif" width="120" alt="Animated character" />
+</p>
 
 <p align="left">
   <!-- Languages -->
