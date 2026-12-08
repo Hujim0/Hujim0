@@ -9,6 +9,13 @@
 ### Proud 🦎🪽✨⬆️☁️
 
 
+## Go projects
+
+| Project | What it does |
+|---|---|
+| [VTFS server](https://github.com/huji-itmo/vtfs-server) | Go `net/http` backend for a Linux kernel filesystem client. SQLite with Goose migrations stores inode and directory metadata. MinIO stores file contents. Tested on Linux 6.18 with a byte-for-byte 512 MiB round trip. |
+| [Dungeon Challenge](https://github.com/Hujim0/dungeon-challenge-go) | Go event processor that tracks dungeon runs and produces player reports, with a CLI and a raylib desktop monitor. |
+
 ### 🏢 Check out my studying repos
 [![HUJI ITMO](https://img.shields.io/badge/GitHub-HUJI_ITMO-181717?style=for-the-badge&logo=github)](https://github.com/huji-itmo)
 
@@ -21,11 +28,6 @@
 </p>
 
 ---
-
-### Go
-| Repository | Description |
-|---|---|
-| **[dungeon-challenge-go](https://github.com/Hujim0/dungeon-challenge-go)** ⭐ | Dungeon challenge simulation with raylib GUI, concurrent event processing & state machine |
 
 ### TypeScript / React / Next.js
 | Repository | Description |
@@ -54,7 +56,6 @@
 ### Java
 | Repository | Description |
 |---|---|
-| **[vtfs-server](https://github.com/huji-itmo/vtfs-server)** ⭐ | POSIX virtual filesystem: inode tables, hard links, chunked I/O, atomic write sessions, MinIO + H2 |
 | [prog-lab5](https://github.com/Hujim0/prog-lab5) | Java 17 + Gradle + Lombok lab |
 
 ### C# / Unity / Godot
@@ -100,6 +101,5 @@
 | **[info-systems-lab3](https://github.com/huji-itmo/info-systems-lab3)** ⭐ | Multi-service Docker Compose: Next.js, Spring Boot, Payara, PostgreSQL, MinIO, Nginx |
 | [distributed-databases-lab1](https://github.com/huji-itmo/distributed-databases-lab1) | PostgreSQL TPC-C benchmarking, SSHFS, devcontainers |
 | [distributed-databases-lab2](https://github.com/huji-itmo/distributed-databases-lab2) / [lab3](https://github.com/huji-itmo/distributed-databases-lab3) / [lab4](https://github.com/huji-itmo/distributed-databases-lab4) | Shell-based distributed database labs |
-| [vtfs-server](https://github.com/huji-itmo/vtfs-server) | Dockerized Spring Boot + MinIO + H2 filesystem |
 | [normal-to-height-map-converter](https://github.com/Hujim0/normal-to-height-map-converter) | Docker Compose: Next.js + .NET API + Nginx |
 
