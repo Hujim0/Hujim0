@@ -3,7 +3,7 @@
      height="300" 
      width="240" 
      alt="demo" 
-     src="https://github.com/Hujim0/Hujim0/blob/d7482493fb85fac51266ba26874864ac2fca4199/output.gif?raw=true" />
+     src="./output.gif" />
 
 
 ### Proud 🦎🪽✨⬆️☁️
